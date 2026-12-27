@@ -1,0 +1,56 @@
+{
+  "Name": "Lookout",
+  "Version": "1.0.0",
+  "Author": "pshkrh",
+  "Description": "Live status for Antigravity, OpenCode, Claude Code, and Codex sessions on Stream Deck.",
+  "UUID": "com.pshkrh.lookout",
+  "Icon": "imgs/pluginIcon",
+  "Category": "Lookout",
+  "CategoryIcon": "imgs/pluginIcon",
+  "CodePath": "bin/plugin.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.5"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12.0"
+    }
+  ],
+  "Nodejs": {
+    "Version": "24"
+  },
+  "Actions": [
+    {
+      "Name": "Status",
+      "UUID": "com.pshkrh.lookout.status",
+      "Icon": "imgs/actionIcon",
+      "Tooltip": "Unified Working, Waiting, Done, Error, and Idle status across coding agents.",
+      "PropertyInspectorPath": "ui/status-pi.html",
+      "DisableAutomaticStates": true,
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/actionIcon"
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Session",
+      "UUID": "com.pshkrh.lookout.session",
+      "Icon": "imgs/actionIcon",
+      "Tooltip": "Auto-fills one active coding agent session per key.",
+      "PropertyInspectorPath": "ui/status-pi.html",
+      "DisableAutomaticStates": true,
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/actionIcon"
+        }
+      ],
+      "SupportedInMultiActions": false
+    }
+  ]
+}
